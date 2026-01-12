@@ -1,4 +1,4 @@
-const baseUrl = "http://localhost:1111/api"
+const baseUrl = import.meta.env.VITE_API_BASE
 
 const getAllProducts = async () => {
   try {
